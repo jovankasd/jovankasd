@@ -67,7 +67,7 @@ text, tspan { white-space: pre; }
 <tspan x="422" y="424.0" class="cc">. </tspan><tspan class="key">GitHub</tspan>: <tspan class="cc">................................. </tspan><tspan class="value">github.com/jovankasd</tspan>
 <tspan x="422" y="454.5">- GitHub Stats -------------------------------------------------</tspan>
 <tspan x="422" y="474.0" class="cc">. </tspan><tspan class="key">Repos</tspan>: <tspan class="cc" id="repo_data_dots">...... </tspan><tspan class="value" id="repo_data">13</tspan> | <tspan class="key">Stars</tspan>: <tspan class="cc" id="star_data_dots">....... </tspan><tspan class="value" id="star_data">0</tspan> | <tspan class="key">Followers</tspan>: <tspan class="cc" id="follower_data_dots">........... </tspan><tspan class="value" id="follower_data">2</tspan>
-<tspan x="422" y="493.5" class="cc">. </tspan><tspan class="key">Commits</tspan>: <tspan class="cc" id="commit_data_dots">........... </tspan><tspan class="value" id="commit_data">121</tspan> | <tspan class="key">Active.Since</tspan>: <tspan class="cc" id="since_data_dots">............ </tspan><tspan class="value" id="since_data">Sep 2023</tspan>
+<tspan x="422" y="493.5" class="cc">. </tspan><tspan class="key">Commits</tspan>: <tspan class="cc" id="commit_data_dots">........... </tspan><tspan class="value" id="commit_data">122</tspan> | <tspan class="key">Active.Since</tspan>: <tspan class="cc" id="since_data_dots">............ </tspan><tspan class="value" id="since_data">Sep 2023</tspan>
 <tspan x="422" y="513.0" class="cc">. </tspan><tspan class="key">Top.Langs</tspan>: <tspan class="cc" id="langs_data_dots">.............. </tspan><tspan class="value" id="langs_data">HTML, TypeScript, Blade, PHP, Python</tspan>
 </text>
 </svg>
