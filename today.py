@@ -9,8 +9,7 @@ import xml.etree.ElementTree as ET
 
 USER = os.environ.get("USER_NAME") or "jovankasd"
 TOKEN = os.environ.get("ACCESS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-# Include linked/secondary commit author login used in Jovanka's own repos
-AUTHOR_LOGINS = {USER.lower(), "jovankasuryadilla130705-tech"}
+AUTHOR_LOGINS = {USER.lower()}
 SVG_FILES = ("dark_mode.svg", "light_mode.svg")
 
 
